@@ -1,0 +1,84 @@
+.HomePage {
+    background-color: var(--bexrizziTanasiniRangi);
+}
+
+.homePage-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.homePage-left {
+    padding-left: 100px;
+    width: 650px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.homePage-text {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+
+}
+
+.rotate {
+    position: relative;
+    top: 160px;
+    right: 350px;
+    z-index: 1;
+    animation-name: rotate;
+    animation-delay: 1s;
+    animation-duration: 4.5s;
+    animation-iteration-count: infinite;
+}
+
+.homePage-title {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0px;
+
+}
+
+.homePage-right {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.homePage-btn {
+    border-radius: 20px;
+    padding: 12px 0;
+    width: 193px;
+    border: none;
+    background-color: var(--AxmattiSpartivkasiniRangi);
+    color: var(--SaidAloniQiziniRangi);
+    font-family: Roboto;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    text-align: center;
+    font-variant: small-caps;
+
+}
+
+.without {
+    position: relative;
+    top: 50px;
+}
+
+.footer-img {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}

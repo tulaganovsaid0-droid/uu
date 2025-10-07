@@ -1,0 +1,75 @@
+.RoomPage-title {
+
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    font-variant: small-caps;
+    padding-top: 100px;
+    background-color: rgb(250, 241, 231);
+}
+
+.RoomPage-part1 {
+    display: flex;
+    background-color: rgb(250, 241, 231);
+}
+
+.roompart1 {
+    width: 452px;
+    height: 375px;
+    margin-left: 450px;
+}
+
+.bit1 {
+    width: 400px;
+    height: 68px;
+    margin-left: 400px;
+    margin-top: 163px;
+}
+
+.bit1-text {
+    font-family: Roboto;
+    font-weight: 500px;
+    font-style: Medium;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    font-variant: small-caps;
+
+}
+
+.bit1-littletext {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 34px;
+    letter-spacing: 0px;
+    padding-top: 10px;
+
+}
+
+.footer {
+    padding: 80px 50px;
+    background-color: var(--bexrizziTanasiniRangi);
+
+}
+
+.footer-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    display: flex;
+}
+
+
+.footer-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
